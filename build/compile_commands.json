@@ -1,0 +1,32 @@
+[
+{
+  "directory": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\include -external:I\"C:\\Program Files\\OpenSSL-Win64\\include\" -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\blockchain_node.dir\\src\\main.cpp.obj /FdCMakeFiles\\blockchain_node.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\src\\main.cpp",
+  "file": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/src/main.cpp",
+  "output": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/blockchain_node.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\include -external:I\"C:\\Program Files\\OpenSSL-Win64\\include\" -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\blockchain_node.dir\\src\\Block.cpp.obj /FdCMakeFiles\\blockchain_node.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\src\\Block.cpp",
+  "file": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/src/Block.cpp",
+  "output": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/blockchain_node.dir/src/Block.cpp.obj"
+},
+{
+  "directory": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\include -external:I\"C:\\Program Files\\OpenSSL-Win64\\include\" -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\blockchain_node.dir\\src\\Blockchain.cpp.obj /FdCMakeFiles\\blockchain_node.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\src\\Blockchain.cpp",
+  "file": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/src/Blockchain.cpp",
+  "output": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/blockchain_node.dir/src/Blockchain.cpp.obj"
+},
+{
+  "directory": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\include -external:I\"C:\\Program Files\\OpenSSL-Win64\\include\" -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\blockchain_node.dir\\src\\Miner.cpp.obj /FdCMakeFiles\\blockchain_node.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\src\\Miner.cpp",
+  "file": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/src/Miner.cpp",
+  "output": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/blockchain_node.dir/src/Miner.cpp.obj"
+},
+{
+  "directory": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\include -external:I\"C:\\Program Files\\OpenSSL-Win64\\include\" -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\blockchain_node.dir\\src\\Node.cpp.obj /FdCMakeFiles\\blockchain_node.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\src\\Node.cpp",
+  "file": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/src/Node.cpp",
+  "output": "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/blockchain_node.dir/src/Node.cpp.obj"
+}
+]

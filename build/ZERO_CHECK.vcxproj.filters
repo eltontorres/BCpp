@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\build\CMakeFiles\220c1287228be51d0bad5dac40068255\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{0ECD179E-599F-3277-BB61-36A77B3B09D7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

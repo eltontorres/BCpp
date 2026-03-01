@@ -1,0 +1,3 @@
+D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/blockchain_node.dir
+D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/edit_cache.dir
+D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/rebuild_cache.dir
