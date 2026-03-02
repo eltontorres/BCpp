@@ -51,7 +51,7 @@ build cmake_object_order_depends_target_blockchain_node: phony || .
 
 build CMakeFiles\blockchain_node.dir\src\main.cpp.obj: CXX_COMPILER__blockchain_node_unscanned_Debug D$:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\src\main.cpp || cmake_object_order_depends_target_blockchain_node
   CONFIG = Debug
-  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17
   INCLUDES = -ID:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\include -external:I"C:\Program Files\OpenSSL-Win64\include" -external:W0
   OBJECT_DIR = CMakeFiles\blockchain_node.dir
   OBJECT_FILE_DIR = CMakeFiles\blockchain_node.dir\src
@@ -61,7 +61,7 @@ build CMakeFiles\blockchain_node.dir\src\main.cpp.obj: CXX_COMPILER__blockchain_
 
 build CMakeFiles\blockchain_node.dir\src\Block.cpp.obj: CXX_COMPILER__blockchain_node_unscanned_Debug D$:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\src\Block.cpp || cmake_object_order_depends_target_blockchain_node
   CONFIG = Debug
-  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17
   INCLUDES = -ID:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\include -external:I"C:\Program Files\OpenSSL-Win64\include" -external:W0
   OBJECT_DIR = CMakeFiles\blockchain_node.dir
   OBJECT_FILE_DIR = CMakeFiles\blockchain_node.dir\src
@@ -71,7 +71,7 @@ build CMakeFiles\blockchain_node.dir\src\Block.cpp.obj: CXX_COMPILER__blockchain
 
 build CMakeFiles\blockchain_node.dir\src\Blockchain.cpp.obj: CXX_COMPILER__blockchain_node_unscanned_Debug D$:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\src\Blockchain.cpp || cmake_object_order_depends_target_blockchain_node
   CONFIG = Debug
-  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17
   INCLUDES = -ID:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\include -external:I"C:\Program Files\OpenSSL-Win64\include" -external:W0
   OBJECT_DIR = CMakeFiles\blockchain_node.dir
   OBJECT_FILE_DIR = CMakeFiles\blockchain_node.dir\src
@@ -81,7 +81,7 @@ build CMakeFiles\blockchain_node.dir\src\Blockchain.cpp.obj: CXX_COMPILER__block
 
 build CMakeFiles\blockchain_node.dir\src\Miner.cpp.obj: CXX_COMPILER__blockchain_node_unscanned_Debug D$:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\src\Miner.cpp || cmake_object_order_depends_target_blockchain_node
   CONFIG = Debug
-  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17
   INCLUDES = -ID:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\include -external:I"C:\Program Files\OpenSSL-Win64\include" -external:W0
   OBJECT_DIR = CMakeFiles\blockchain_node.dir
   OBJECT_FILE_DIR = CMakeFiles\blockchain_node.dir\src
@@ -91,7 +91,7 @@ build CMakeFiles\blockchain_node.dir\src\Miner.cpp.obj: CXX_COMPILER__blockchain
 
 build CMakeFiles\blockchain_node.dir\src\Node.cpp.obj: CXX_COMPILER__blockchain_node_unscanned_Debug D$:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\src\Node.cpp || cmake_object_order_depends_target_blockchain_node
   CONFIG = Debug
-  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17
   INCLUDES = -ID:\Downloads\max_e_nosso\cpp_bitcoin_like-blockchain\include -external:I"C:\Program Files\OpenSSL-Win64\include" -external:W0
   OBJECT_DIR = CMakeFiles\blockchain_node.dir
   OBJECT_FILE_DIR = CMakeFiles\blockchain_node.dir\src

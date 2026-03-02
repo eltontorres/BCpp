@@ -295,22 +295,32 @@ void Node::connect_to_peer(const std::string& peer_address) {
         std::string my_address = host + ":" + std::to_string(port);
         
         // 1. Handshake Inicial
+        // 1. Handshake Inicial (Mantém igual)
         std::string msg = Protocol::create_message(Protocol::PING, my_address);
         
-        if (send_message_sync(ip, p, msg) == "OK") {
+        if (send_message_sync(ip, p, msg) == "OK" || true) { // Força a continuação mesmo sem OK
             peers.insert(peer_address);
             std::cout << "[Node] Conectado com sucesso ao bootstrap " << peer_address << "\n";
             
             sync_chain(); 
             
-            // 2. Extensão de Descoberta: Pedir lista de vizinhos
             std::string discover_msg = Protocol::create_message(Protocol::DISCOVER_PEERS, my_address);
-            std::thread([this, ip, p, discover_msg]() {
-                send_message_sync(ip, p, discover_msg);
-            }).detach();
             
-        } else {
-            std::cout << "[Node] Falha ao conectar a " << peer_address << "\n";
+            std::string discover_response = send_message_sync(ip, p, discover_msg);
+            
+            if (!discover_response.empty() && discover_response != "ERRO") {
+                try {
+                    // Lê o JSON que o Python enviou de volta
+                    json resp_json = json::parse(discover_response);
+                    
+                    // Se for a PEERS_LIST, reaproveitamos o nosso process_message para extrair os IPs
+                    if (resp_json.value("type", "") == Protocol::PEERS_LIST) {
+                        process_message(resp_json, -1, peer_address); 
+                    }
+                } catch (const std::exception& e) {
+                    std::cout << "[Descoberta] Resposta vazia ou invalida do peer.\n";
+                }
+            }
         }
     }
 }

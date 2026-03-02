@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.10)
 project(BlockchainLSD)
 
-set(CMAKE_CXX_STANDART 17)
-set(CMAKE_CXX_STANDART_REQUIRED True)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED True)
 
 find_package(OpenSSL REQUIRED)
 find_package(Threads REQUIRED)

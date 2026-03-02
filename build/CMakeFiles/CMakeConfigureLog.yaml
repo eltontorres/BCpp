@@ -44,6 +44,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -63,14 +64,14 @@ events:
       
       The output was:
       0
-      Versão do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
-      Compilação de 28/02/2026 20:11:54 iniciada.
+      Vers├úo do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
+      Compila├º├úo de 02/03/2026 11:04:48 iniciada.
       
-      Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\4.3.0-rc1\\CompilerIdC\\CompilerIdC.vcxproj" no nó 1 (destinos padrão).
+      Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\4.3.0-rc1\\CompilerIdC\\CompilerIdC.vcxproj" no n├│ 1 (destinos padr├úo).
       PrepareForBuild:
-        Criando o diretório "Debug\\".
-        A saída estruturada está habilitada. A formatação do diagnóstico do compilador refletirá a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
-        Criando o diretório "Debug\\CompilerIdC.tlog\\".
+        Criando o diret├│rio "Debug\\".
+        A sa├¡da estruturada est├í habilitada. A formata├º├úo do diagn├│stico do compilador refletir├í a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
+        Criando o diret├│rio "Debug\\CompilerIdC.tlog\\".
       InitializeBuildStatus:
         Criando "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
         Tocando "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
@@ -87,13 +88,13 @@ events:
       FinalizeBuildStatus:
         Excluindo o arquivo "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
         Tocando "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
-      Projeto de compilação pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\4.3.0-rc1\\CompilerIdC\\CompilerIdC.vcxproj" (destinos padrão).
+      Projeto de compila├º├úo pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\4.3.0-rc1\\CompilerIdC\\CompilerIdC.vcxproj" (destinos padr├úo).
       
-      Compilação com êxito.
+      Compila├º├úo com ├¬xito.
           0 Aviso(s)
           0 Erro(s)
       
-      Tempo Decorrido 00:00:00.40
+      Tempo Decorrido 00:00:00.44
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -135,6 +136,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -153,6 +155,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -189,6 +192,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -224,6 +228,9 @@ events:
       - "C:/Program Files/CMake/bin/lld-link.com"
       - "C:/Program Files/CMake/bin/lld-link.exe"
       - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/estor/.local/bin/lld-link.com"
+      - "C:/Users/estor/.local/bin/lld-link.exe"
+      - "C:/Users/estor/.local/bin/lld-link"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link.com"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link"
@@ -248,6 +255,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -282,6 +290,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -300,6 +309,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -334,6 +344,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -369,6 +380,9 @@ events:
       - "C:/Program Files/CMake/bin/mt.com"
       - "C:/Program Files/CMake/bin/mt.exe"
       - "C:/Program Files/CMake/bin/mt"
+      - "C:/Users/estor/.local/bin/mt.com"
+      - "C:/Users/estor/.local/bin/mt.exe"
+      - "C:/Users/estor/.local/bin/mt"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/mt.com"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/mt.exe"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/mt"
@@ -393,6 +407,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -427,6 +442,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -445,6 +461,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -485,6 +502,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -504,14 +522,14 @@ events:
       
       The output was:
       0
-      Versão do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
-      Compilação de 28/02/2026 20:11:55 iniciada.
+      Vers├úo do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
+      Compila├º├úo de 02/03/2026 11:04:49 iniciada.
       
-      Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\4.3.0-rc1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" no nó 1 (destinos padrão).
+      Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\4.3.0-rc1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" no n├│ 1 (destinos padr├úo).
       PrepareForBuild:
-        Criando o diretório "Debug\\".
-        A saída estruturada está habilitada. A formatação do diagnóstico do compilador refletirá a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
-        Criando o diretório "Debug\\CompilerIdCXX.tlog\\".
+        Criando o diret├│rio "Debug\\".
+        A sa├¡da estruturada est├í habilitada. A formata├º├úo do diagn├│stico do compilador refletir├í a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
+        Criando o diret├│rio "Debug\\CompilerIdCXX.tlog\\".
       InitializeBuildStatus:
         Criando "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
         Tocando "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
@@ -528,13 +546,13 @@ events:
       FinalizeBuildStatus:
         Excluindo o arquivo "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
         Tocando "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
-      Projeto de compilação pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\4.3.0-rc1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (destinos padrão).
+      Projeto de compila├º├úo pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\4.3.0-rc1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (destinos padr├úo).
       
-      Compilação com êxito.
+      Compila├º├úo com ├¬xito.
           0 Aviso(s)
           0 Erro(s)
       
-      Tempo Decorrido 00:00:00.42
+      Tempo Decorrido 00:00:00.59
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -576,6 +594,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -611,6 +630,9 @@ events:
       - "C:/Program Files/CMake/bin/lld-link.com"
       - "C:/Program Files/CMake/bin/lld-link.exe"
       - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/estor/.local/bin/lld-link.com"
+      - "C:/Users/estor/.local/bin/lld-link.exe"
+      - "C:/Users/estor/.local/bin/lld-link"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link.com"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link"
@@ -635,6 +657,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -671,6 +694,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -715,6 +739,9 @@ events:
       - "C:/Program Files/CMake/bin/rc.com"
       - "C:/Program Files/CMake/bin/rc.exe"
       - "C:/Program Files/CMake/bin/rc"
+      - "C:/Users/estor/.local/bin/rc.com"
+      - "C:/Users/estor/.local/bin/rc.exe"
+      - "C:/Users/estor/.local/bin/rc"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/rc.com"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/rc.exe"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/rc"
@@ -775,6 +802,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -794,8 +822,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-dcmmmj"
-      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-dcmmmj"
+      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-9a07g7"
+      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-9a07g7"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
@@ -805,35 +833,35 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-dcmmmj'
+        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-9a07g7'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e9085.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
-        Versão do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
-        Compilação de 28/02/2026 20:11:55 iniciada.
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_bf47b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Vers├úo do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
+        Compila├º├úo de 02/03/2026 11:04:50 iniciada.
         
-        Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-dcmmmj\\cmTC_e9085.vcxproj" no nó 1 (destinos padrão).
+        Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9a07g7\\cmTC_bf47b.vcxproj" no n├│ 1 (destinos padr├úo).
         PrepareForBuild:
-          A saída estruturada está habilitada. A formatação do diagnóstico do compilador refletirá a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
-          Criando o diretório "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-dcmmmj\\Debug\\".
-          Criando o diretório "cmTC_e9085.dir\\Debug\\cmTC_e9085.tlog\\".
+          A sa├¡da estruturada est├í habilitada. A formata├º├úo do diagn├│stico do compilador refletir├í a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
+          Criando o diret├│rio "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9a07g7\\Debug\\".
+          Criando o diret├│rio "cmTC_bf47b.dir\\Debug\\cmTC_bf47b.tlog\\".
         InitializeBuildStatus:
-          Criando "cmTC_e9085.dir\\Debug\\cmTC_e9085.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
-          Tocando "cmTC_e9085.dir\\Debug\\cmTC_e9085.tlog\\unsuccessfulbuild".
+          Criando "cmTC_bf47b.dir\\Debug\\cmTC_bf47b.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
+          Tocando "cmTC_bf47b.dir\\Debug\\cmTC_bf47b.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_e9085.dir\\Debug\\\\" /Fd"cmTC_e9085.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
-          Microsoft (R) C/C++ Optimizing Compiler Versão 19.50.35725 para x64
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_bf47b.dir\\Debug\\\\" /Fd"cmTC_bf47b.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Vers├úo 19.50.35725 para x64
           Copyright (C) Microsoft Corporation. Todos os direitos reservados.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_e9085.dir\\Debug\\\\" /Fd"cmTC_e9085.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_bf47b.dir\\Debug\\\\" /Fd"cmTC_bf47b.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-dcmmmj\\Debug\\cmTC_e9085.exe" /INCREMENTAL /ILK:"cmTC_e9085.dir\\Debug\\cmTC_e9085.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-dcmmmj/Debug/cmTC_e9085.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-dcmmmj/Debug/cmTC_e9085.lib" /MACHINE:X64  /machine:x64 cmTC_e9085.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_e9085.vcxproj -> D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-dcmmmj\\Debug\\cmTC_e9085.exe
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9a07g7\\Debug\\cmTC_bf47b.exe" /INCREMENTAL /ILK:"cmTC_bf47b.dir\\Debug\\cmTC_bf47b.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-9a07g7/Debug/cmTC_bf47b.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-9a07g7/Debug/cmTC_bf47b.lib" /MACHINE:X64  /machine:x64 cmTC_bf47b.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_bf47b.vcxproj -> D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9a07g7\\Debug\\cmTC_bf47b.exe
         FinalizeBuildStatus:
-          Excluindo o arquivo "cmTC_e9085.dir\\Debug\\cmTC_e9085.tlog\\unsuccessfulbuild".
-          Tocando "cmTC_e9085.dir\\Debug\\cmTC_e9085.tlog\\cmTC_e9085.lastbuildstate".
-        Projeto de compilação pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-dcmmmj\\cmTC_e9085.vcxproj" (destinos padrão).
+          Excluindo o arquivo "cmTC_bf47b.dir\\Debug\\cmTC_bf47b.tlog\\unsuccessfulbuild".
+          Tocando "cmTC_bf47b.dir\\Debug\\cmTC_bf47b.tlog\\cmTC_bf47b.lastbuildstate".
+        Projeto de compila├º├úo pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9a07g7\\cmTC_bf47b.vcxproj" (destinos padr├úo).
         
-        Compilação com êxito.
+        Compila├º├úo com ├¬xito.
             0 Aviso(s)
             0 Erro(s)
         
@@ -877,8 +905,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-6ebyjw"
-      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-6ebyjw"
+      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-7rdhxo"
+      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-7rdhxo"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -889,39 +917,39 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-6ebyjw'
+        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-7rdhxo'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_99891.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
-        Versão do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
-        Compilação de 28/02/2026 20:11:56 iniciada.
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f1220.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Vers├úo do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
+        Compila├º├úo de 02/03/2026 11:04:51 iniciada.
         
-        Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6ebyjw\\cmTC_99891.vcxproj" no nó 1 (destinos padrão).
+        Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7rdhxo\\cmTC_f1220.vcxproj" no n├│ 1 (destinos padr├úo).
         PrepareForBuild:
-          A saída estruturada está habilitada. A formatação do diagnóstico do compilador refletirá a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
-          Criando o diretório "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6ebyjw\\Debug\\".
-          Criando o diretório "cmTC_99891.dir\\Debug\\cmTC_99891.tlog\\".
+          A sa├¡da estruturada est├í habilitada. A formata├º├úo do diagn├│stico do compilador refletir├í a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
+          Criando o diret├│rio "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7rdhxo\\Debug\\".
+          Criando o diret├│rio "cmTC_f1220.dir\\Debug\\cmTC_f1220.tlog\\".
         InitializeBuildStatus:
-          Criando "cmTC_99891.dir\\Debug\\cmTC_99891.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
-          Tocando "cmTC_99891.dir\\Debug\\cmTC_99891.tlog\\unsuccessfulbuild".
+          Criando "cmTC_f1220.dir\\Debug\\cmTC_f1220.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
+          Tocando "cmTC_f1220.dir\\Debug\\cmTC_f1220.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_99891.dir\\Debug\\\\" /Fd"cmTC_99891.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
-          Microsoft (R) C/C++ Optimizing Compiler Versão 19.50.35725 para x64
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_f1220.dir\\Debug\\\\" /Fd"cmTC_f1220.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Vers├úo 19.50.35725 para x64
           Copyright (C) Microsoft Corporation. Todos os direitos reservados.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_99891.dir\\Debug\\\\" /Fd"cmTC_99891.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_f1220.dir\\Debug\\\\" /Fd"cmTC_f1220.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6ebyjw\\Debug\\cmTC_99891.exe" /INCREMENTAL /ILK:"cmTC_99891.dir\\Debug\\cmTC_99891.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-6ebyjw/Debug/cmTC_99891.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-6ebyjw/Debug/cmTC_99891.lib" /MACHINE:X64  /machine:x64 cmTC_99891.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_99891.vcxproj -> D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6ebyjw\\Debug\\cmTC_99891.exe
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7rdhxo\\Debug\\cmTC_f1220.exe" /INCREMENTAL /ILK:"cmTC_f1220.dir\\Debug\\cmTC_f1220.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-7rdhxo/Debug/cmTC_f1220.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-7rdhxo/Debug/cmTC_f1220.lib" /MACHINE:X64  /machine:x64 cmTC_f1220.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_f1220.vcxproj -> D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7rdhxo\\Debug\\cmTC_f1220.exe
         FinalizeBuildStatus:
-          Excluindo o arquivo "cmTC_99891.dir\\Debug\\cmTC_99891.tlog\\unsuccessfulbuild".
-          Tocando "cmTC_99891.dir\\Debug\\cmTC_99891.tlog\\cmTC_99891.lastbuildstate".
-        Projeto de compilação pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6ebyjw\\cmTC_99891.vcxproj" (destinos padrão).
+          Excluindo o arquivo "cmTC_f1220.dir\\Debug\\cmTC_f1220.tlog\\unsuccessfulbuild".
+          Tocando "cmTC_f1220.dir\\Debug\\cmTC_f1220.tlog\\cmTC_f1220.lastbuildstate".
+        Projeto de compila├º├úo pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7rdhxo\\cmTC_f1220.vcxproj" (destinos padr├úo).
         
-        Compilação com êxito.
+        Compila├º├úo com ├¬xito.
             0 Aviso(s)
             0 Erro(s)
         
-        Tempo Decorrido 00:00:00.38
+        Tempo Decorrido 00:00:00.39
         
       exitCode: 0
   -
@@ -973,556 +1001,6 @@ events:
     candidate_directories:
       - "C:/Program Files/OpenSSL-Win64/include/"
       - "C:/Program Files/OpenSSL-Win64/"
-    searched_directories:
-      - "C:/Program Files/OpenSSL-Win64/include/openssl/ssl.h"
-      - "C:/Program Files/OpenSSL-Win64/openssl/ssl.h"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\Program Files\\dotnet\\"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\texlive\\2025\\bin\\windows"
-        - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
-        - "C:\\Users\\estor\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/BlockchainLSD"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/Program Files/CMake"
-        - "C:/Program Files (x86)/BlockchainLSD"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindOpenSSL.cmake:450 (find_library)"
-      - "CMakeLists.txt:7 (find_package)"
-    mode: "library"
-    variable: "LIB_EAY_DEBUG"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "libcrypto64MDd"
-      - "libcryptoMDd"
-      - "libcryptod"
-      - "libcrypto"
-      - "libeay32MDd"
-      - "libeay32d"
-      - "cryptod"
-      - "libcrypto64MDd"
-      - "libcryptoMDd"
-      - "libcryptod"
-      - "libeay32MDd"
-      - "libeay32d"
-      - "cryptod"
-    candidate_directories:
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/"
-    searched_directories:
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\Program Files\\dotnet\\"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\texlive\\2025\\bin\\windows"
-        - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
-        - "C:\\Users\\estor\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/BlockchainLSD"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/Program Files/CMake"
-        - "C:/Program Files (x86)/BlockchainLSD"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "C:/Program Files (x86)/BlockchainLSD/bin"
-        - "C:/Program Files/CMake/bin"
-        - "/bin"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindOpenSSL.cmake:476 (find_library)"
-      - "CMakeLists.txt:7 (find_package)"
-    mode: "library"
-    variable: "LIB_EAY_RELEASE"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "libcrypto64MD"
-      - "libcryptoMD"
-      - "libcrypto"
-      - "libeay32MD"
-      - "libeay32"
-      - "crypto"
-      - "libcrypto64MD"
-      - "libcryptoMD"
-      - "libcrypto"
-      - "libeay32MD"
-      - "libeay32"
-      - "crypto"
-    candidate_directories:
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/"
-    searched_directories:
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\Program Files\\dotnet\\"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\texlive\\2025\\bin\\windows"
-        - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
-        - "C:\\Users\\estor\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/BlockchainLSD"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/Program Files/CMake"
-        - "C:/Program Files (x86)/BlockchainLSD"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "C:/Program Files (x86)/BlockchainLSD/bin"
-        - "C:/Program Files/CMake/bin"
-        - "/bin"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindOpenSSL.cmake:501 (find_library)"
-      - "CMakeLists.txt:7 (find_package)"
-    mode: "library"
-    variable: "SSL_EAY_DEBUG"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "libssl64MDd"
-      - "libsslMDd"
-      - "libssld"
-      - "libssl"
-      - "ssleay32MDd"
-      - "ssleay32d"
-      - "ssld"
-      - "libssl64MDd"
-      - "libsslMDd"
-      - "libssld"
-      - "ssleay32MDd"
-      - "ssleay32d"
-      - "ssld"
-    candidate_directories:
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/"
-    searched_directories:
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MDd/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\Program Files\\dotnet\\"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\texlive\\2025\\bin\\windows"
-        - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
-        - "C:\\Users\\estor\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/BlockchainLSD"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/Program Files/CMake"
-        - "C:/Program Files (x86)/BlockchainLSD"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "C:/Program Files (x86)/BlockchainLSD/bin"
-        - "C:/Program Files/CMake/bin"
-        - "/bin"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindOpenSSL.cmake:527 (find_library)"
-      - "CMakeLists.txt:7 (find_package)"
-    mode: "library"
-    variable: "SSL_EAY_RELEASE"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "libssl64MD"
-      - "libsslMD"
-      - "libssl"
-      - "ssleay32MD"
-      - "ssleay32"
-      - "ssl"
-      - "libssl64MD"
-      - "libsslMD"
-      - "libssl"
-      - "ssleay32MD"
-      - "ssleay32"
-      - "ssl"
-    candidate_directories:
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/"
-    searched_directories:
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/VC/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/lib/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-      - "C:/Program Files/OpenSSL-Win64/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\Program Files\\dotnet\\"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\texlive\\2025\\bin\\windows"
-        - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
-        - "C:\\Users\\estor\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/BlockchainLSD"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/Program Files/CMake"
-        - "C:/Program Files (x86)/BlockchainLSD"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "C:/Program Files (x86)/BlockchainLSD/bin"
-        - "C:/Program Files/CMake/bin"
-        - "/bin"
-...
-
----
-events:
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindOpenSSL.cmake:370 (find_path)"
-      - "CMakeLists.txt:7 (find_package)"
-    mode: "path"
-    variable: "OPENSSL_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "openssl/ssl.h"
-    candidate_directories:
-      - "C:/Program Files/OpenSSL-Win64/include/"
-      - "C:/Program Files/OpenSSL-Win64/"
     found: "C:/Program Files/OpenSSL-Win64/include/"
     search_context:
       ENV{PATH}:
@@ -1535,6 +1013,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -1597,6 +1076,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -1661,6 +1141,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -1727,6 +1208,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -1791,6 +1273,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -1837,6 +1320,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -1858,8 +1342,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-i0frzb"
-      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-i0frzb"
+      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-5zzca9"
+      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-5zzca9"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
@@ -1869,39 +1353,39 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-i0frzb'
+        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-5zzca9'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2df88.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
-        Versão do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
-        Compilação de 28/02/2026 20:15:21 iniciada.
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_11d71.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Vers├úo do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
+        Compila├º├úo de 02/03/2026 11:04:51 iniciada.
         
-        Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0frzb\\cmTC_2df88.vcxproj" no nó 1 (destinos padrão).
+        Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zzca9\\cmTC_11d71.vcxproj" no n├│ 1 (destinos padr├úo).
         PrepareForBuild:
-          A saída estruturada está habilitada. A formatação do diagnóstico do compilador refletirá a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
-          Criando o diretório "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0frzb\\Debug\\".
-          Criando o diretório "cmTC_2df88.dir\\Debug\\cmTC_2df88.tlog\\".
+          A sa├¡da estruturada est├í habilitada. A formata├º├úo do diagn├│stico do compilador refletir├í a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
+          Criando o diret├│rio "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zzca9\\Debug\\".
+          Criando o diret├│rio "cmTC_11d71.dir\\Debug\\cmTC_11d71.tlog\\".
         InitializeBuildStatus:
-          Criando "cmTC_2df88.dir\\Debug\\cmTC_2df88.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
-          Tocando "cmTC_2df88.dir\\Debug\\cmTC_2df88.tlog\\unsuccessfulbuild".
+          Criando "cmTC_11d71.dir\\Debug\\cmTC_11d71.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
+          Tocando "cmTC_11d71.dir\\Debug\\cmTC_11d71.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2df88.dir\\Debug\\\\" /Fd"cmTC_2df88.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0frzb\\src.c"
-          Microsoft (R) C/C++ Optimizing Compiler Versão 19.50.35725 para x64
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_11d71.dir\\Debug\\\\" /Fd"cmTC_11d71.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zzca9\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Vers├úo 19.50.35725 para x64
           Copyright (C) Microsoft Corporation. Todos os direitos reservados.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2df88.dir\\Debug\\\\" /Fd"cmTC_2df88.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0frzb\\src.c"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_11d71.dir\\Debug\\\\" /Fd"cmTC_11d71.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zzca9\\src.c"
           src.c
-        D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0frzb\\src.c(1,10): error C1083: Não é possível abrir arquivo incluir: 'pthread.h': No such file or directory [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0frzb\\cmTC_2df88.vcxproj]
-        Projeto de compilação pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0frzb\\cmTC_2df88.vcxproj" (destinos padrão) -- FALHA.
+        D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zzca9\\src.c(1,10): error C1083: N├úo ├® poss├¡vel abrir arquivo incluir: 'pthread.h': No such file or directory [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zzca9\\cmTC_11d71.vcxproj]
+        Projeto de compila├º├úo pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zzca9\\cmTC_11d71.vcxproj" (destinos padr├úo) -- FALHA.
         
-        FALHA da compilação.
+        FALHA da compila├º├úo.
         
-        "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0frzb\\cmTC_2df88.vcxproj" (destino padrão) (1) ->
+        "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zzca9\\cmTC_11d71.vcxproj" (destino padr├úo) (1) ->
         (ClCompile destino) -> 
-          D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0frzb\\src.c(1,10): error C1083: Não é possível abrir arquivo incluir: 'pthread.h': No such file or directory [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0frzb\\cmTC_2df88.vcxproj]
+          D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zzca9\\src.c(1,10): error C1083: N├úo ├® poss├¡vel abrir arquivo incluir: 'pthread.h': No such file or directory [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zzca9\\cmTC_11d71.vcxproj]
         
             0 Aviso(s)
             1 Erro(s)
         
-        Tempo Decorrido 00:00:00.36
+        Tempo Decorrido 00:00:00.24
         
       exitCode: 1
   -
@@ -1914,8 +1398,8 @@ events:
     checks:
       - "Looking for pthread_create in pthreads"
     directories:
-      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-of34x3"
-      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-of34x3"
+      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-x1lh3l"
+      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-x1lh3l"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
@@ -1925,41 +1409,41 @@ events:
       variable: "CMAKE_HAVE_PTHREADS_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-of34x3'
+        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-x1lh3l'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2d83d.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
-        Versão do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
-        Compilação de 28/02/2026 20:15:22 iniciada.
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_3b6db.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Vers├úo do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
+        Compila├º├úo de 02/03/2026 11:04:52 iniciada.
         
-        Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-of34x3\\cmTC_2d83d.vcxproj" no nó 1 (destinos padrão).
+        Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x1lh3l\\cmTC_3b6db.vcxproj" no n├│ 1 (destinos padr├úo).
         PrepareForBuild:
-          A saída estruturada está habilitada. A formatação do diagnóstico do compilador refletirá a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
-          Criando o diretório "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-of34x3\\Debug\\".
-          Criando o diretório "cmTC_2d83d.dir\\Debug\\cmTC_2d83d.tlog\\".
+          A sa├¡da estruturada est├í habilitada. A formata├º├úo do diagn├│stico do compilador refletir├í a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
+          Criando o diret├│rio "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x1lh3l\\Debug\\".
+          Criando o diret├│rio "cmTC_3b6db.dir\\Debug\\cmTC_3b6db.tlog\\".
         InitializeBuildStatus:
-          Criando "cmTC_2d83d.dir\\Debug\\cmTC_2d83d.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
-          Tocando "cmTC_2d83d.dir\\Debug\\cmTC_2d83d.tlog\\unsuccessfulbuild".
+          Criando "cmTC_3b6db.dir\\Debug\\cmTC_3b6db.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
+          Tocando "cmTC_3b6db.dir\\Debug\\cmTC_3b6db.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2d83d.dir\\Debug\\\\" /Fd"cmTC_2d83d.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-of34x3\\CheckFunctionExists.c"
-          Microsoft (R) C/C++ Optimizing Compiler Versão 19.50.35725 para x64
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_3b6db.dir\\Debug\\\\" /Fd"cmTC_3b6db.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x1lh3l\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Vers├úo 19.50.35725 para x64
           Copyright (C) Microsoft Corporation. Todos os direitos reservados.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2d83d.dir\\Debug\\\\" /Fd"cmTC_2d83d.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-of34x3\\CheckFunctionExists.c"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_3b6db.dir\\Debug\\\\" /Fd"cmTC_3b6db.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x1lh3l\\CheckFunctionExists.c"
           CheckFunctionExists.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-of34x3\\Debug\\cmTC_2d83d.exe" /INCREMENTAL /ILK:"cmTC_2d83d.dir\\Debug\\cmTC_2d83d.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-of34x3/Debug/cmTC_2d83d.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-of34x3/Debug/cmTC_2d83d.lib" /MACHINE:X64  /machine:x64 cmTC_2d83d.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: não é possível abrir o arquivo 'pthreads.lib' [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-of34x3\\cmTC_2d83d.vcxproj]
-        Projeto de compilação pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-of34x3\\cmTC_2d83d.vcxproj" (destinos padrão) -- FALHA.
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x1lh3l\\Debug\\cmTC_3b6db.exe" /INCREMENTAL /ILK:"cmTC_3b6db.dir\\Debug\\cmTC_3b6db.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-x1lh3l/Debug/cmTC_3b6db.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-x1lh3l/Debug/cmTC_3b6db.lib" /MACHINE:X64  /machine:x64 cmTC_3b6db.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: n├úo ├® poss├¡vel abrir o arquivo 'pthreads.lib' [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x1lh3l\\cmTC_3b6db.vcxproj]
+        Projeto de compila├º├úo pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x1lh3l\\cmTC_3b6db.vcxproj" (destinos padr├úo) -- FALHA.
         
-        FALHA da compilação.
+        FALHA da compila├º├úo.
         
-        "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-of34x3\\cmTC_2d83d.vcxproj" (destino padrão) (1) ->
+        "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x1lh3l\\cmTC_3b6db.vcxproj" (destino padr├úo) (1) ->
         (Link destino) -> 
-          LINK : fatal error LNK1104: não é possível abrir o arquivo 'pthreads.lib' [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-of34x3\\cmTC_2d83d.vcxproj]
+          LINK : fatal error LNK1104: n├úo ├® poss├¡vel abrir o arquivo 'pthreads.lib' [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x1lh3l\\cmTC_3b6db.vcxproj]
         
             0 Aviso(s)
             1 Erro(s)
         
-        Tempo Decorrido 00:00:00.32
+        Tempo Decorrido 00:00:00.30
         
       exitCode: 1
   -
@@ -1972,8 +1456,8 @@ events:
     checks:
       - "Looking for pthread_create in pthread"
     directories:
-      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-kyyytq"
-      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-kyyytq"
+      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-16as1r"
+      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-16as1r"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
@@ -1983,36 +1467,36 @@ events:
       variable: "CMAKE_HAVE_PTHREAD_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-kyyytq'
+        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-16as1r'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ebd45.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
-        Versão do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
-        Compilação de 28/02/2026 20:15:22 iniciada.
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e03c7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Vers├úo do MSBuild 18.3.0-release-26070-10+3972042b7 para .NET Framework
+        Compila├º├úo de 02/03/2026 11:04:52 iniciada.
         
-        Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kyyytq\\cmTC_ebd45.vcxproj" no nó 1 (destinos padrão).
+        Projeto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16as1r\\cmTC_e03c7.vcxproj" no n├│ 1 (destinos padr├úo).
         PrepareForBuild:
-          A saída estruturada está habilitada. A formatação do diagnóstico do compilador refletirá a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
-          Criando o diretório "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kyyytq\\Debug\\".
-          Criando o diretório "cmTC_ebd45.dir\\Debug\\cmTC_ebd45.tlog\\".
+          A sa├¡da estruturada est├í habilitada. A formata├º├úo do diagn├│stico do compilador refletir├í a hierarquia de erros. Consulte https://aka.ms/cpp/structured-output para obter mais detalhes.
+          Criando o diret├│rio "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16as1r\\Debug\\".
+          Criando o diret├│rio "cmTC_e03c7.dir\\Debug\\cmTC_e03c7.tlog\\".
         InitializeBuildStatus:
-          Criando "cmTC_ebd45.dir\\Debug\\cmTC_ebd45.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
-          Tocando "cmTC_ebd45.dir\\Debug\\cmTC_ebd45.tlog\\unsuccessfulbuild".
+          Criando "cmTC_e03c7.dir\\Debug\\cmTC_e03c7.tlog\\unsuccessfulbuild" porque "AlwaysCreate" foi especificado.
+          Tocando "cmTC_e03c7.dir\\Debug\\cmTC_e03c7.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_ebd45.dir\\Debug\\\\" /Fd"cmTC_ebd45.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kyyytq\\CheckFunctionExists.c"
-          Microsoft (R) C/C++ Optimizing Compiler Versão 19.50.35725 para x64
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_e03c7.dir\\Debug\\\\" /Fd"cmTC_e03c7.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16as1r\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Vers├úo 19.50.35725 para x64
           Copyright (C) Microsoft Corporation. Todos os direitos reservados.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_ebd45.dir\\Debug\\\\" /Fd"cmTC_ebd45.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kyyytq\\CheckFunctionExists.c"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_e03c7.dir\\Debug\\\\" /Fd"cmTC_e03c7.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16as1r\\CheckFunctionExists.c"
           CheckFunctionExists.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kyyytq\\Debug\\cmTC_ebd45.exe" /INCREMENTAL /ILK:"cmTC_ebd45.dir\\Debug\\cmTC_ebd45.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-kyyytq/Debug/cmTC_ebd45.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-kyyytq/Debug/cmTC_ebd45.lib" /MACHINE:X64  /machine:x64 cmTC_ebd45.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: não é possível abrir o arquivo 'pthread.lib' [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kyyytq\\cmTC_ebd45.vcxproj]
-        Projeto de compilação pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kyyytq\\cmTC_ebd45.vcxproj" (destinos padrão) -- FALHA.
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16as1r\\Debug\\cmTC_e03c7.exe" /INCREMENTAL /ILK:"cmTC_e03c7.dir\\Debug\\cmTC_e03c7.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-16as1r/Debug/cmTC_e03c7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-16as1r/Debug/cmTC_e03c7.lib" /MACHINE:X64  /machine:x64 cmTC_e03c7.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: n├úo ├® poss├¡vel abrir o arquivo 'pthread.lib' [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16as1r\\cmTC_e03c7.vcxproj]
+        Projeto de compila├º├úo pronto "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16as1r\\cmTC_e03c7.vcxproj" (destinos padr├úo) -- FALHA.
         
-        FALHA da compilação.
+        FALHA da compila├º├úo.
         
-        "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kyyytq\\cmTC_ebd45.vcxproj" (destino padrão) (1) ->
+        "D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16as1r\\cmTC_e03c7.vcxproj" (destino padr├úo) (1) ->
         (Link destino) -> 
-          LINK : fatal error LNK1104: não é possível abrir o arquivo 'pthread.lib' [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kyyytq\\cmTC_ebd45.vcxproj]
+          LINK : fatal error LNK1104: n├úo ├® poss├¡vel abrir o arquivo 'pthread.lib' [D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16as1r\\cmTC_e03c7.vcxproj]
         
             0 Aviso(s)
             1 Erro(s)
@@ -2074,6 +1558,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -2281,6 +1766,15 @@ events:
       - "C:/Program Files/CMake/bin/samu.com"
       - "C:/Program Files/CMake/bin/samu.exe"
       - "C:/Program Files/CMake/bin/samu"
+      - "C:/Users/estor/.local/bin/ninja-build.com"
+      - "C:/Users/estor/.local/bin/ninja-build.exe"
+      - "C:/Users/estor/.local/bin/ninja-build"
+      - "C:/Users/estor/.local/bin/ninja.com"
+      - "C:/Users/estor/.local/bin/ninja.exe"
+      - "C:/Users/estor/.local/bin/ninja"
+      - "C:/Users/estor/.local/bin/samu.com"
+      - "C:/Users/estor/.local/bin/samu.exe"
+      - "C:/Users/estor/.local/bin/samu"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/ninja-build.com"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/ninja-build.exe"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/ninja-build"
@@ -2355,6 +1849,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -2405,6 +1900,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -2440,6 +1936,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -2497,6 +1994,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -2604,6 +2102,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -2639,6 +2138,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -2691,6 +2191,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -2766,6 +2267,9 @@ events:
       - "C:/Program Files/CMake/bin/lld-link.com"
       - "C:/Program Files/CMake/bin/lld-link.exe"
       - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/estor/.local/bin/lld-link.com"
+      - "C:/Users/estor/.local/bin/lld-link.exe"
+      - "C:/Users/estor/.local/bin/lld-link"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link.com"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link"
@@ -2815,6 +2319,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -2865,6 +2370,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -2900,6 +2406,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -2950,6 +2457,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -3006,6 +2514,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -3056,6 +2565,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -3091,6 +2601,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -3147,6 +2658,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -3204,6 +2716,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -3311,6 +2824,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -3386,6 +2900,9 @@ events:
       - "C:/Program Files/CMake/bin/lld-link.com"
       - "C:/Program Files/CMake/bin/lld-link.exe"
       - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/estor/.local/bin/lld-link.com"
+      - "C:/Users/estor/.local/bin/lld-link.exe"
+      - "C:/Users/estor/.local/bin/lld-link"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link.com"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lld-link"
@@ -3435,6 +2952,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -3488,6 +3006,7 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/"
       - "C:/Users/estor/AppData/Local/Python/bin/"
@@ -3556,6 +3075,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -3579,8 +3099,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-yrv7wp"
-      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-yrv7wp"
+      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-yf16uz"
+      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-yf16uz"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
@@ -3590,11 +3110,11 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-yrv7wp'
+        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-yf16uz'
         
-        Run Build Command(s): C:/PROGRA~1/MICROS~1/18/COMMUN~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_412c5
-        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_MBCS  /DWIN32 /D_WINDOWS /W3  /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_412c5.dir\\CMakeCCompilerABI.c.obj /FdCMakeFiles\\cmTC_412c5.dir\\ /FS -c "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_412c5.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_412c5.dir\\CMakeCCompilerABI.c.obj  /out:cmTC_412c5.exe /implib:cmTC_412c5.lib /pdb:cmTC_412c5.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        Run Build Command(s): C:/PROGRA~1/MICROS~1/18/COMMUN~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_12872
+        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_MBCS  /DWIN32 /D_WINDOWS /W3  /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_12872.dir\\CMakeCCompilerABI.c.obj /FdCMakeFiles\\cmTC_12872.dir\\ /FS -c "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_12872.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_12872.dir\\CMakeCCompilerABI.c.obj  /out:cmTC_12872.exe /implib:cmTC_12872.lib /pdb:cmTC_12872.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
         
       exitCode: 0
   -
@@ -3634,8 +3154,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-c738np"
-      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-c738np"
+      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-k2lxcm"
+      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-k2lxcm"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -3646,11 +3166,11 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-c738np'
+        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-k2lxcm'
         
-        Run Build Command(s): C:/PROGRA~1/MICROS~1/18/COMMUN~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_0df01
-        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -D_MBCS  /DWIN32 /D_WINDOWS /W3 /GR /EHsc  /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_0df01.dir\\CMakeCXXCompilerABI.cpp.obj /FdCMakeFiles\\cmTC_0df01.dir\\ /FS -c "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_0df01.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_0df01.dir\\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_0df01.exe /implib:cmTC_0df01.lib /pdb:cmTC_0df01.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        Run Build Command(s): C:/PROGRA~1/MICROS~1/18/COMMUN~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_27fe3
+        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -D_MBCS  /DWIN32 /D_WINDOWS /W3 /GR /EHsc  /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_27fe3.dir\\CMakeCXXCompilerABI.cpp.obj /FdCMakeFiles\\cmTC_27fe3.dir\\ /FS -c "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_27fe3.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_27fe3.dir\\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_27fe3.exe /implib:cmTC_27fe3.lib /pdb:cmTC_27fe3.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
         
       exitCode: 0
   -
@@ -3768,6 +3288,8 @@ events:
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/../modules/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/../modules/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/../modules/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/../modules/"
@@ -3869,6 +3391,8 @@ events:
       - "C:/Program Files/Git/cmd/NAME"
       - "C:/Program Files/CMake/bin/../modules/NAME"
       - "C:/Program Files/CMake/bin/NAME"
+      - "C:/Users/estor/.local/bin/../modules/NAME"
+      - "C:/Users/estor/.local/bin/NAME"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/../modules/NAME"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/NAME"
       - "C:/texlive/2025/bin/windows/../modules/NAME"
@@ -3932,6 +3456,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -4038,6 +3563,8 @@ events:
       - "C:/Program Files/Git/cmd/"
       - "C:/Program Files/CMake/bin/include/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/include/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/include/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/"
       - "C:/texlive/2025/bin/windows/include/"
@@ -4104,6 +3631,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -4298,6 +3826,11 @@ events:
       - "C:/Program Files/CMake/bin/VC/"
       - "C:/Program Files/CMake/bin/lib/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/lib/VC/x64/MDd/"
+      - "C:/Users/estor/.local/bin/lib/VC/"
+      - "C:/Users/estor/.local/bin/VC/"
+      - "C:/Users/estor/.local/bin/lib/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lib/VC/x64/MDd/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lib/VC/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/VC/"
@@ -4497,6 +4030,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -4690,6 +4224,11 @@ events:
       - "C:/Program Files/CMake/bin/VC/"
       - "C:/Program Files/CMake/bin/lib/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/lib/VC/x64/MD/"
+      - "C:/Users/estor/.local/bin/lib/VC/"
+      - "C:/Users/estor/.local/bin/VC/"
+      - "C:/Users/estor/.local/bin/lib/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lib/VC/x64/MD/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lib/VC/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/VC/"
@@ -4883,6 +4422,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -5077,6 +4617,11 @@ events:
       - "C:/Program Files/CMake/bin/VC/"
       - "C:/Program Files/CMake/bin/lib/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/lib/VC/x64/MDd/"
+      - "C:/Users/estor/.local/bin/lib/VC/"
+      - "C:/Users/estor/.local/bin/VC/"
+      - "C:/Users/estor/.local/bin/lib/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lib/VC/x64/MDd/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lib/VC/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/VC/"
@@ -5276,6 +4821,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -5469,6 +5015,11 @@ events:
       - "C:/Program Files/CMake/bin/VC/"
       - "C:/Program Files/CMake/bin/lib/"
       - "C:/Program Files/CMake/bin/"
+      - "C:/Users/estor/.local/bin/lib/VC/x64/MD/"
+      - "C:/Users/estor/.local/bin/lib/VC/"
+      - "C:/Users/estor/.local/bin/VC/"
+      - "C:/Users/estor/.local/bin/lib/"
+      - "C:/Users/estor/.local/bin/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lib/VC/x64/MD/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/lib/VC/"
       - "C:/Users/estor/AppData/Local/Microsoft/WindowsApps/VC/"
@@ -5662,6 +5213,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -5730,6 +5282,7 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
         - "C:\\Program Files\\Git\\cmd"
         - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\estor\\.local\\bin"
         - "C:\\Users\\estor\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\texlive\\2025\\bin\\windows"
         - "C:\\Users\\estor\\AppData\\Local\\Python\\bin"
@@ -5764,8 +5317,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-fm4cy5"
-      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-fm4cy5"
+      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-k7rwdt"
+      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-k7rwdt"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/4.3.0-rc1/msvcstl.modules.json"
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
@@ -5775,13 +5328,13 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-fm4cy5'
+        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-k7rwdt'
         
-        Run Build Command(s): C:/PROGRA~1/MICROS~1/18/COMMUN~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_69855
-        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DCMAKE_HAVE_LIBC_PTHREAD -D_MBCS  /DWIN32 /D_WINDOWS /W3  /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_69855.dir\\src.c.obj /FdCMakeFiles\\cmTC_69855.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fm4cy5\\src.c
-        FAILED: CMakeFiles/cmTC_69855.dir/src.c.obj 
-        C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DCMAKE_HAVE_LIBC_PTHREAD -D_MBCS  /DWIN32 /D_WINDOWS /W3  /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_69855.dir\\src.c.obj /FdCMakeFiles\\cmTC_69855.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fm4cy5\\src.c
-        D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-fm4cy5\\src.c(1): fatal error C1083: Não é possível abrir arquivo incluir: 'pthread.h': No such file or directory
+        Run Build Command(s): C:/PROGRA~1/MICROS~1/18/COMMUN~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_d83cb
+        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DCMAKE_HAVE_LIBC_PTHREAD -D_MBCS  /DWIN32 /D_WINDOWS /W3  /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_d83cb.dir\\src.c.obj /FdCMakeFiles\\cmTC_d83cb.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k7rwdt\\src.c
+        FAILED: CMakeFiles/cmTC_d83cb.dir/src.c.obj 
+        C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DCMAKE_HAVE_LIBC_PTHREAD -D_MBCS  /DWIN32 /D_WINDOWS /W3  /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_d83cb.dir\\src.c.obj /FdCMakeFiles\\cmTC_d83cb.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k7rwdt\\src.c
+        D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k7rwdt\\src.c(1): fatal error C1083: Não é possível abrir arquivo incluir: 'pthread.h': No such file or directory
         ninja: build stopped: subcommand failed.
         
       exitCode: 1
@@ -5795,8 +5348,8 @@ events:
     checks:
       - "Looking for pthread_create in pthreads"
     directories:
-      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-1bw6il"
-      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-1bw6il"
+      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-qr2csc"
+      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-qr2csc"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/4.3.0-rc1/msvcstl.modules.json"
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
@@ -5806,14 +5359,14 @@ events:
       variable: "CMAKE_HAVE_PTHREADS_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-1bw6il'
+        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-qr2csc'
         
-        Run Build Command(s): C:/PROGRA~1/MICROS~1/18/COMMUN~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_877dd
-        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_MBCS  /DWIN32 /D_WINDOWS /W3 -DCHECK_FUNCTION_EXISTS=pthread_create /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_877dd.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_877dd.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1bw6il\\CheckFunctionExists.c
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_877dd.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_877dd.dir\\CheckFunctionExists.c.obj  /out:cmTC_877dd.exe /implib:cmTC_877dd.lib /pdb:cmTC_877dd.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
-        FAILED: cmTC_877dd.exe 
-        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_877dd.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_877dd.dir\\CheckFunctionExists.c.obj  /out:cmTC_877dd.exe /implib:cmTC_877dd.lib /pdb:cmTC_877dd.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
-        LINK Pass 1: command "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_877dd.dir\\CheckFunctionExists.c.obj /out:cmTC_877dd.exe /implib:cmTC_877dd.lib /pdb:cmTC_877dd.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_877dd.dir/intermediate.manifest CMakeFiles\\cmTC_877dd.dir/manifest.res" failed (exit code 1104) with the following output:\x0d
+        Run Build Command(s): C:/PROGRA~1/MICROS~1/18/COMMUN~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_4e2f9
+        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_MBCS  /DWIN32 /D_WINDOWS /W3 -DCHECK_FUNCTION_EXISTS=pthread_create /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_4e2f9.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_4e2f9.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qr2csc\\CheckFunctionExists.c
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_4e2f9.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_4e2f9.dir\\CheckFunctionExists.c.obj  /out:cmTC_4e2f9.exe /implib:cmTC_4e2f9.lib /pdb:cmTC_4e2f9.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        FAILED: cmTC_4e2f9.exe 
+        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_4e2f9.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_4e2f9.dir\\CheckFunctionExists.c.obj  /out:cmTC_4e2f9.exe /implib:cmTC_4e2f9.lib /pdb:cmTC_4e2f9.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        LINK Pass 1: command "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_4e2f9.dir\\CheckFunctionExists.c.obj /out:cmTC_4e2f9.exe /implib:cmTC_4e2f9.lib /pdb:cmTC_4e2f9.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_4e2f9.dir/intermediate.manifest CMakeFiles\\cmTC_4e2f9.dir/manifest.res" failed (exit code 1104) with the following output:\x0d
         LINK : fatal error LNK1104: não é possível abrir o arquivo 'pthreads.lib'\x0d\x0d
         ninja: build stopped: subcommand failed.
         
@@ -5828,8 +5381,8 @@ events:
     checks:
       - "Looking for pthread_create in pthread"
     directories:
-      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-cudnf9"
-      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-cudnf9"
+      source: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-oabrwt"
+      binary: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-oabrwt"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: "D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/4.3.0-rc1/msvcstl.modules.json"
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
@@ -5839,14 +5392,14 @@ events:
       variable: "CMAKE_HAVE_PTHREAD_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-cudnf9'
+        Change Dir: 'D:/Downloads/max_e_nosso/cpp_bitcoin_like-blockchain/build/CMakeFiles/CMakeScratch/TryCompile-oabrwt'
         
-        Run Build Command(s): C:/PROGRA~1/MICROS~1/18/COMMUN~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_11911
-        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_MBCS  /DWIN32 /D_WINDOWS /W3 -DCHECK_FUNCTION_EXISTS=pthread_create /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_11911.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_11911.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cudnf9\\CheckFunctionExists.c
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_11911.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_11911.dir\\CheckFunctionExists.c.obj  /out:cmTC_11911.exe /implib:cmTC_11911.lib /pdb:cmTC_11911.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
-        FAILED: cmTC_11911.exe 
-        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_11911.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_11911.dir\\CheckFunctionExists.c.obj  /out:cmTC_11911.exe /implib:cmTC_11911.lib /pdb:cmTC_11911.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
-        LINK Pass 1: command "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_11911.dir\\CheckFunctionExists.c.obj /out:cmTC_11911.exe /implib:cmTC_11911.lib /pdb:cmTC_11911.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_11911.dir/intermediate.manifest CMakeFiles\\cmTC_11911.dir/manifest.res" failed (exit code 1104) with the following output:\x0d
+        Run Build Command(s): C:/PROGRA~1/MICROS~1/18/COMMUN~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_f0caf
+        [1/2] C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_MBCS  /DWIN32 /D_WINDOWS /W3 -DCHECK_FUNCTION_EXISTS=pthread_create /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_f0caf.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_f0caf.dir\\ /FS -c D:\\Downloads\\max_e_nosso\\cpp_bitcoin_like-blockchain\\build\\CMakeFiles\\CMakeScratch\\TryCompile-oabrwt\\CheckFunctionExists.c
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_f0caf.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_f0caf.dir\\CheckFunctionExists.c.obj  /out:cmTC_f0caf.exe /implib:cmTC_f0caf.lib /pdb:cmTC_f0caf.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        FAILED: cmTC_f0caf.exe 
+        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1950 --intdir=CMakeFiles\\cmTC_f0caf.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_f0caf.dir\\CheckFunctionExists.c.obj  /out:cmTC_f0caf.exe /implib:cmTC_f0caf.lib /pdb:cmTC_f0caf.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        LINK Pass 1: command "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_f0caf.dir\\CheckFunctionExists.c.obj /out:cmTC_f0caf.exe /implib:cmTC_f0caf.lib /pdb:cmTC_f0caf.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_f0caf.dir/intermediate.manifest CMakeFiles\\cmTC_f0caf.dir/manifest.res" failed (exit code 1104) with the following output:\x0d
         LINK : fatal error LNK1104: não é possível abrir o arquivo 'pthread.lib'\x0d\x0d
         ninja: build stopped: subcommand failed.
         
